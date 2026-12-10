@@ -1,0 +1,10 @@
+.ds-airbnb-logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.ds-airbnb-logo__img {
+  display: block;
+  width: calc(var(--spacing) * 26);
+  height: calc(var(--spacing) * 8);
+}

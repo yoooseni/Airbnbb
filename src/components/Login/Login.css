@@ -1,0 +1,67 @@
+.ds-login {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing);
+}
+
+.ds-login__host-link {
+  white-space: nowrap;
+}
+
+.ds-login__globe {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--color-text);
+}
+
+.ds-login__menu-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing);
+  height: calc(var(--spacing) * 10);
+  padding-inline: var(--spacing);
+  border-radius: var(--radius-full);
+  border: var(--border-width-thin) solid var(--color-border);
+  background: var(--color-bg);
+  cursor: pointer;
+  position: relative;
+}
+
+.ds-login__menu-btn:focus-visible {
+  outline: 2px solid var(--color-primary-02);
+  outline-offset: 2px;
+}
+
+.ds-login__hamburger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text);
+}
+
+.ds-login__avatar {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.ds-login__avatar-circle {
+  display: block;
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+  border-radius: var(--radius-full);
+  background: var(--color-neutral-07);
+  overflow: hidden;
+}
+
+.ds-login__notification-dot {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: calc(var(--spacing) * 3);
+  height: calc(var(--spacing) * 3);
+  border-radius: var(--radius-full);
+  background: var(--color-primary-02);
+  border: var(--border-width-thin) solid var(--color-bg);
+}

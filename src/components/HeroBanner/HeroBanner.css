@@ -1,0 +1,115 @@
+.ds-hero {
+  position: relative;
+  width: 100%;
+  min-height: calc(var(--spacing) * 105);
+  overflow: hidden;
+  background: var(--color-shade-02);
+  font-family: var(--font-sans);
+}
+
+.ds-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--color-shade-02);
+  opacity: 0.3;
+}
+
+.ds-hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: calc(var(--spacing) * 320);
+  margin: 0 auto;
+  padding: calc(var(--spacing) * 12) calc(var(--spacing) * 10);
+}
+
+.ds-hero__title {
+  font-size: calc(var(--spacing) * 8);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-shade-01);
+  letter-spacing: -0.02em;
+  margin: 0 0 calc(var(--spacing) * 6);
+  line-height: var(--leading-tight);
+}
+
+.ds-hero__search-pill {
+  display: flex;
+  align-items: center;
+  background: var(--color-shade-01);
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-lg);
+  padding: calc(var(--spacing) * 1);
+  margin-top: calc(var(--spacing) * 8);
+}
+
+.ds-hero__field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: calc(var(--spacing) * 1) calc(var(--spacing) * 3);
+  cursor: text;
+}
+
+.ds-hero__field--who {
+  flex: 1;
+}
+
+.ds-hero__field-label {
+  font-size: var(--text-type-mirco-text-10pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  color: var(--color-text);
+  line-height: var(--leading-tight);
+}
+
+.ds-hero__field-input {
+  border: 0;
+  background: transparent;
+  font-size: var(--text-type-body-copy-14pt-regular);
+  color: var(--color-text);
+  padding: 0;
+  margin-top: calc(var(--spacing) * 0.5);
+  outline: none;
+  width: 100%;
+  font-family: var(--font-sans);
+}
+
+.ds-hero__field-input::placeholder {
+  color: var(--color-text-secondary);
+}
+
+.ds-hero__divider {
+  width: var(--border-width-thin);
+  height: calc(var(--spacing) * 6);
+  background: var(--color-border);
+  flex-shrink: 0;
+}
+
+.ds-hero__who-group {
+  display: flex;
+  align-items: center;
+  flex: 1.2;
+}
+
+.ds-hero__search-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 12);
+  height: calc(var(--spacing) * 12);
+  border-radius: var(--radius-full);
+  background: var(--color-primary-02);
+  border: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+  margin: calc(var(--spacing) * 0.5);
+  transition: background var(--duration-fast) var(--ease-standard);
+}
+
+.ds-hero__search-btn:hover {
+  background: var(--color-primary-hover);
+}
+
+.ds-hero__search-icon {
+  width: calc(var(--spacing) * 5);
+  height: calc(var(--spacing) * 5);
+  color: var(--color-shade-01);
+}

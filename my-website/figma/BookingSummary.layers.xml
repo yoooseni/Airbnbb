@@ -1,0 +1,136 @@
+Currently selected nodes:
+- 812:12281: Container
+
+
+<frame id="812:12281" name="Container" x="0" y="0" width="390" height="519">
+  <frame id="812:12282" name="Container" x="25" y="25" width="340" height="103">
+    <frame id="812:12283" name="Container:margin" x="0" y="0" width="119" height="103">
+      <frame id="812:12284" name="Container" x="0" y="0" width="103" height="103">
+        <frame id="812:12285" name="Image" x="0" y="0" width="103" height="103" />
+      </frame>
+    </frame>
+    <frame id="812:12286" name="Container" x="119" y="30.5" width="221" height="42">
+      <frame id="812:12287" name="Heading 2" x="0" y="0" width="221" height="24">
+        <text id="812:12288" name="STAY 2572" x="0" y="0" width="93" height="24" />
+      </frame>
+      <frame id="812:12289" name="Container:margin" x="0" y="24" width="221" height="18">
+        <frame id="812:12290" name="Container" x="0" y="2" width="221" height="16">
+          <frame id="812:12291" name="Text" x="0" y="0" width="91" height="16">
+            <frame id="812:12292" name="Text" x="0" y="2" width="12" height="12">
+              <frame id="812:12293" name="Container" x="0" y="0" width="12" height="12" />
+            </frame>
+            <frame id="812:12295" name="Text" x="12" y="0" width="63" height="16">
+              <text id="812:12296" name="4.98 (487)" x="4" y="0" width="59" height="16" />
+            </frame>
+          </frame>
+          <frame id="812:12297" name="Container" x="91" y="0" width="100" height="16">
+            <frame id="812:12298" name="Container" x="0" y="2" width="16" height="12">
+              <frame id="812:12299" name="Container" x="0" y="0" width="12" height="12" />
+            </frame>
+            <frame id="812:12301" name="Container" x="16" y="0" width="84" height="16">
+              <text id="812:12302" name="Guest favourite" x="0" y="0" width="84" height="16" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="812:12303" name="Container" x="25" y="144" width="340" height="40">
+    <frame id="812:12304" name="Container" x="0" y="0" width="340" height="18">
+      <text id="812:12305" name="Free cancellation" x="0" y="0" width="116" height="18" />
+    </frame>
+    <frame id="812:12306" name="Container:margin" x="0" y="18" width="340" height="22">
+      <frame id="812:12307" name="Container" x="0" y="4" width="340" height="18">
+        <text id="812:12308" name="Cancel before 21 January for a full refund." x="0" y="-1" width="271" height="18" />
+        <frame id="812:12309" name="Button" x="270.796875" y="0" width="64.71875" height="18">
+          <text id="812:12310" name="Full policy" x="0" y="-1" width="62" height="18" />
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="812:12311" name="Container" x="25" y="200" width="340" height="1" />
+  <frame id="812:12312" name="Container" x="25" y="217" width="340" height="44">
+    <frame id="812:12313" name="Container" x="264.0625" y="0" width="75.9375" height="32">
+      <frame id="812:12314" name="Button" x="0" y="0" width="75.9375" height="32">
+        <frame id="812:12315" name="Text" x="16" y="8" width="43.9375" height="16">
+          <text id="812:12316" name="Change" x="1" y="-1" width="43" height="16" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="812:12317" name="Container" x="0" y="0" width="340" height="44">
+      <frame id="812:12318" name="Container" x="0" y="0" width="340" height="18">
+        <text id="812:12319" name="Dates" x="0" y="0" width="40" height="18" />
+      </frame>
+      <frame id="812:12320" name="Container" x="0" y="18" width="340" height="26">
+        <text id="812:12321" name="22–24 Jan 2027" x="0" y="8" width="106" height="18" />
+      </frame>
+    </frame>
+    <frame id="812:12322" name="Button" x="264.0625" y="0" width="75.9375" height="32">
+      <text id="812:12323" name="Change" x="17" y="7" width="43" height="16" />
+    </frame>
+  </frame>
+  <frame id="812:12324" name="Container" x="25" y="277" width="340" height="1" />
+  <frame id="812:12325" name="Container" x="25" y="294" width="340" height="44">
+    <frame id="812:12326" name="Container" x="264.0625" y="0" width="75.9375" height="32">
+      <frame id="812:12327" name="Button" x="0" y="0" width="75.9375" height="32">
+        <frame id="812:12328" name="Text" x="16" y="8" width="43.9375" height="16">
+          <text id="812:12329" name="Change" x="1" y="-1" width="43" height="16" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="812:12330" name="Container" x="0" y="0" width="340" height="44">
+      <frame id="812:12331" name="Container" x="0" y="0" width="340" height="18">
+        <text id="812:12332" name="Guests" x="0" y="0" width="48" height="18" />
+      </frame>
+      <frame id="812:12333" name="Container" x="0" y="18" width="340" height="26">
+        <text id="812:12334" name="1 adult" x="0" y="8" width="43" height="18" />
+      </frame>
+    </frame>
+    <frame id="812:12335" name="Button" x="264.0625" y="0" width="75.9375" height="32">
+      <text id="812:12336" name="Change" x="17" y="7" width="43" height="16" />
+    </frame>
+  </frame>
+  <frame id="812:12337" name="Container" x="25" y="354" width="340" height="1" />
+  <frame id="812:12338" name="Container" x="25" y="371" width="340" height="123">
+    <frame id="812:12339" name="Heading 2" x="0" y="0" width="340" height="18">
+      <text id="812:12340" name="Price details" x="0" y="0" width="84" height="18" />
+    </frame>
+    <frame id="812:12341" name="Container" x="0" y="18" width="340" height="105">
+      <frame id="812:12342" name="Container" x="0" y="8" width="340" height="18">
+        <text id="812:12343" name="2 nights x £170.46" x="0" y="0" width="119" height="18" />
+        <frame id="812:12344" name="Container" x="287" y="0" width="53" height="18">
+          <text id="812:12345" name="£340.91" x="0" y="0" width="53" height="18" />
+        </frame>
+      </frame>
+      <frame id="812:12346" name="Container:margin" x="0" y="26" width="340" height="17">
+        <frame id="812:12347" name="Container" x="0" y="16" width="340" height="1" />
+      </frame>
+      <frame id="812:12348" name="Container" x="0" y="43" width="340" height="34">
+        <frame id="812:12349" name="Container" x="0" y="16" width="65.90625" height="18">
+          <text id="812:12350" name="Total" x="0" y="0" width="34" height="18" />
+          <frame id="812:12351" name="Text:margin" x="34" y="0" width="31.90625" height="18">
+            <frame id="812:12352" name="Text" x="4" y="0" width="27.90625" height="18">
+              <frame id="812:12353" name="Container" x="0" y="0" width="27.90625" height="18">
+                <frame id="812:12354" name="Button - Current currency: GBP. Change payment currency" x="0" y="0" width="27.90625" height="18">
+                  <text id="812:12355" name="GBP" x="0" y="-1" width="28" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="812:12356" name="Container" x="284" y="16" width="56" height="18">
+          <text id="812:12357" name="£340.91" x="0" y="0" width="56" height="18" />
+        </frame>
+      </frame>
+      <frame id="812:12358" name="Container:margin" x="0" y="77" width="340" height="28">
+        <frame id="812:12359" name="Container" x="0" y="8" width="340" height="20">
+          <frame id="812:12360" name="Button" x="0" y="1" width="110.453125" height="18">
+            <text id="812:12361" name="Price breakdown" x="0" y="-1" width="105" height="18" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

@@ -1,0 +1,107 @@
+.ds-staycard {
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.ds-staycard__image {
+  position: relative;
+  aspect-ratio: 1 / 0.95;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  background: var(--color-neutral-05);
+  overflow: hidden;
+}
+
+.ds-staycard__heart {
+  position: absolute;
+  top: calc(var(--spacing) * 3);
+  right: calc(var(--spacing) * 3);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1;
+}
+
+.ds-staycard__heart-icon {
+  width: calc(var(--spacing) * 6);
+  height: calc(var(--spacing) * 6);
+  color: var(--color-shade-01);
+  filter: drop-shadow(var(--shadow-sm));
+}
+
+.ds-staycard__dots {
+  position: absolute;
+  bottom: calc(var(--spacing) * 3);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: calc(var(--spacing) * 1);
+}
+
+.ds-staycard__dot {
+  width: calc(var(--spacing) * 1.5);
+  height: calc(var(--spacing) * 1.5);
+  border-radius: var(--radius-full);
+  background: var(--color-shade-01);
+  opacity: 0.55;
+}
+
+.ds-staycard__dot--active {
+  opacity: 1;
+}
+
+.ds-staycard__body {
+  padding-top: calc(var(--spacing) * 3);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 0.5);
+}
+
+.ds-staycard__row-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.ds-staycard__city {
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+  color: var(--color-text);
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ds-staycard__rating {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 0.5);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.ds-staycard__star {
+  width: calc(var(--spacing) * 3.5);
+  height: calc(var(--spacing) * 3.5);
+}
+
+.ds-staycard__location,
+.ds-staycard__dates {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: var(--leading-normal);
+}
+
+.ds-staycard__price {
+  font-size: var(--text-type-body-copy-16pt-regular);
+  color: var(--color-text);
+  margin: calc(var(--spacing) * 1) 0 0;
+}
+
+.ds-staycard__price strong {
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+}

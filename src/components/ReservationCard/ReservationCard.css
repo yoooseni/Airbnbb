@@ -1,0 +1,68 @@
+.ds-rescard {
+  width: calc(var(--spacing) * 85);
+  flex-shrink: 0;
+  border-radius: var(--radius-lg);
+  border: var(--border-width-thin) solid var(--color-border);
+  background: var(--color-bg);
+  padding: calc(var(--spacing) * 5);
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: box-shadow var(--duration-fast) var(--ease-standard);
+}
+
+.ds-rescard:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.ds-rescard__heading {
+  font-size: var(--text-type-body-copy-14pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  color: var(--color-text);
+  margin: 0 0 calc(var(--spacing) * 4);
+}
+
+.ds-rescard__body {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+}
+
+.ds-rescard__thumb {
+  width: calc(var(--spacing) * 24);
+  height: calc(var(--spacing) * 17);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-raised);
+  flex-shrink: 0;
+}
+
+.ds-rescard__info {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 0.5);
+  min-width: 0;
+}
+
+.ds-rescard__status {
+  font-size: var(--text-type-mirco-text-10pt-semibold);
+  font-weight: var(--font-weight-type-mirco-text-10pt-semibold);
+  color: var(--color-primary-02);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.ds-rescard__title {
+  font-size: var(--text-type-body-copy-14pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  color: var(--color-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ds-rescard__code {
+  font-size: var(--text-type-body-copy-12pt-regular);
+  color: var(--color-text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

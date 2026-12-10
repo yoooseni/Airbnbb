@@ -1,0 +1,15 @@
+<instance id="418:3086" name="Login" x="1111" y="21" width="249" height="38">
+  <frame id="I418:3086;6:802" name="Frame 19" x="168" y="0" width="81" height="38">
+    <rounded-rectangle id="I418:3086;6:747" name="Rectangle 7" x="0" y="0" width="81" height="38" />
+    <frame id="I418:3086;6:761" name="Frame 17" x="12" y="15" width="14" height="8.000003814697266">
+      <line id="I418:3086;6:758" name="Line 5" x="0" y="0" width="14" height="0.000001223918872028662" />
+      <line id="I418:3086;6:759" name="Line 6" x="0" y="4.000001430511475" width="14" height="0.000001223918872028662" />
+      <line id="I418:3086;6:760" name="Line 7" x="0" y="8.00000286102295" width="14" height="0.000001223918872028662" />
+    </frame>
+    <frame id="I418:3086;6:789" name="Frame 18" x="42" y="2" width="32" height="34" />
+  </frame>
+  <frame id="I418:3086;6:807" name="Frame 20" x="128" y="11" width="16" height="16" />
+  <text id="I418:3086;8:187" name="Become a Host" x="0" y="11" width="104" height="17" />
+</instance>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

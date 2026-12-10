@@ -1,0 +1,1828 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "Button": {
+      "reviewVersion": 2,
+      "reviewer": "Airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/HtS9bMxdhQ0I4W43kETU48/Airbnb-UI-Kit--Community---Copy-?node-id=238-2153&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "outline",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": true,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "outline",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "outline",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Primary, Secondary, Outline, Tertiary, HasIcon, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-10T07:53:17.853Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Primary",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Secondary",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Outline",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "outline",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Tertiary",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "HasIcon",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": true,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "outline",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "outline",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "outline",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "l",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "m",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "s",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "9c7cc60f7ff0f89173dbb9f40c97d69310a6f523e550c1cf591f83f537bce8d1",
+        "cssHash": "83f57cb33d396a32c16ee3a14fb9ffcb05dbed0a19d0f920682778d18abafe65",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "a2981e6688ad881efc806e423eb1d6df1dd067d64f91268e3548abeb7e742f16"
+      }
+    },
+    "Card": {
+      "reviewVersion": 2,
+      "reviewer": "Airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/HtS9bMxdhQ0I4W43kETU48/Airbnb-UI-Kit--Community---Copy-?node-id=238-2378"
+      },
+      "scope": [
+        {
+          "props": {
+            "cardType": "default",
+            "isFavorited": false
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-12-10T07:54:13.918Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "cardType": "default",
+            "isFavorited": false
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "a0aa2254f537d5e107090e4af83200febdd10d47b0a973810ce26c6f6edbed5c",
+        "cssHash": "4622b6439ee7ace70d3b7e59094db2302975d8bf1de951f810a8c22feabf1c36",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "a2981e6688ad881efc806e423eb1d6df1dd067d64f91268e3548abeb7e742f16"
+      }
+    },
+    "RadioButton": {
+      "reviewVersion": 2,
+      "reviewer": "airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/HtS9bMxdhQ0I4W43kETU48/Airbnb-UI-Kit--Community---Copy-?node-id=213-1944"
+      },
+      "scope": [
+        {
+          "props": {
+            "orientation": "horizontal"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "horizontal",
+            "defaultChecked": true
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "orientation": "horizontal",
+            "disabled": true
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Unchecked, Checked, WithItems, Focus, Disabled, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+      "reviewedAt": "2026-12-10T13:39:24.245Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Unchecked",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal"
+          }
+        },
+        {
+          "story": "Checked",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "defaultChecked": true
+          }
+        },
+        {
+          "story": "WithItems",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal"
+          }
+        },
+        {
+          "story": "Focus",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal"
+          }
+        },
+        {
+          "story": "Disabled",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "disabled": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "defaultChecked": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/RadioButton/RadioButton.stories.tsx",
+          "props": {
+            "orientation": "horizontal",
+            "disabled": true
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "eb67484a795d8d853bbe85735c9dec8e90a4a490370c21b7dbf8841471d329a7",
+        "cssHash": "1a41d365950e4ff97098a63adbb50a583bed171399a89939a37161210f6f5516",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+      }
+    },
+    "ContentSwitcher": {
+      "reviewVersion": 2,
+      "reviewer": "airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=418-8303&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "size": "sm"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "size": "md"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "size": "lg"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Sm, Md, Lg, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-10T13:03:49.269Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Sm",
+          "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+          "props": {
+            "size": "sm"
+          }
+        },
+        {
+          "story": "Md",
+          "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+          "props": {
+            "size": "md"
+          }
+        },
+        {
+          "story": "Lg",
+          "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+          "props": {
+            "size": "lg"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+          "props": {
+            "size": "sm"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+          "props": {
+            "size": "md"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+          "props": {
+            "size": "lg"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "29d2e61b0cb05e563caa0d63ac642a21ea43486867c79473f52f3e97dc37b264",
+        "cssHash": "7f359ac6308f4b2e632335f83935899696f5708c09abc2447f8b16c15541fc5f",
+        "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+      }
+    },
+    "HeroBanner": {
+      "reviewVersion": 2,
+      "reviewer": "airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=418-8303&m=dev"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-10T13:18:11.705Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/HeroBanner/HeroBanner.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "8b3ff0e254b1d8c33b3cb126568cd429484c2227464df3271e6c6e899a9d33a5",
+        "cssHash": "0e86684230417866aff9450a283540796251c7975e39c81363969f28183cc877",
+        "dependencyHash": "1fd1717f15b402b3b901ae367daacc8be7d21171a64155bea0690443f936e2af"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+      }
+    },
+    "ReservationCard": {
+      "reviewVersion": 2,
+      "reviewer": "airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=767-348&m=dev"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "hover"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default; appearance:true, pointer:true; ",
+      "reviewedAt": "2026-12-10T13:21:11.260Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/ReservationCard/ReservationCard.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "8d4661e6bd305ec20675e3f83f7be7934a7d3f0c92ea3ae155e6017b2668daad",
+        "cssHash": "5f035c13cda918f7dbd3a215f2e4ab8be9c48b4f1935f736f9b419e95422e992",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+      }
+    },
+    "SiteFooter": {
+      "reviewVersion": 2,
+      "reviewer": "airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=389-2752&m=dev"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-10T12:18:04.289Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/SiteFooter/SiteFooter.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "b6ea980e669de03ca465476746d06c8eddd82f4f39d49167fd3769c7ffdb84b6",
+        "cssHash": "be3773a0fd8bf14e38a518db902cb6a8b187d0aec1460e02af54328cadf04338",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+      }
+    },
+    "StayCard": {
+      "reviewVersion": 2,
+      "reviewer": "airbnb",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=424-10613&m=dev"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-12-10T13:23:16.969Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/StayCard/StayCard.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "24265152ec13e6aa5bdd7c7a7b1d162c0d4b9e5dff8248ad58f5c65a6aa1871b",
+        "cssHash": "c135f2f9ca507c2e7cf12d9793188af8a5d22c24b9ce554fa9ce67972c29b24f",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+      }
+    }
+  },
+  "history": [
+    {
+      "component": "ContentSwitcher",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "airbnb",
+        "source": {
+          "kind": "spec",
+          "ref": "components.baseline.json#ContentSwitcher"
+        },
+        "scope": [
+          {
+            "props": {
+              "size": "sm"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "size": "md"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "size": "lg"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Sm, Md, Lg, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-10T11:09:08.961Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Sm",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "sm"
+            }
+          },
+          {
+            "story": "Md",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "md"
+            }
+          },
+          {
+            "story": "Lg",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "lg"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "sm"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "md"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "lg"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "41705509cd468a7fa0deb72d7fb7e96b207faefad3ed3b75af47203588a6be89",
+          "cssHash": "af2f361d71149a8cce3c381ae42e4571194ce4aa550682d094522398793a775c",
+          "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+        }
+      }
+    },
+    {
+      "component": "SiteFooter",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "pnpm ds:review StayCard",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=389-2752&m=dev"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-10T12:16:18.940Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src/components/SiteFooter/SiteFooter.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "b6ea980e669de03ca465476746d06c8eddd82f4f39d49167fd3769c7ffdb84b6",
+          "cssHash": "be3773a0fd8bf14e38a518db902cb6a8b187d0aec1460e02af54328cadf04338",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+        }
+      }
+    },
+    {
+      "component": "HeroBanner",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=418-8303&m=dev"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-10T12:14:06.062Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src/components/HeroBanner/HeroBanner.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "6d58593d6ab79cf009ab6f81bebe52c12c74d4d179b42b33edf7d0377a042290",
+          "cssHash": "549a1bb509a9bb33dca45b6768d0d908bab5c28eeb298cfd4a4a6bcaaefad52f",
+          "dependencyHash": "67e2abbe927704d434e2cd70b6e8a32e312bd9930822bf1f144a35735d0d46f2"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+        }
+      }
+    },
+    {
+      "component": "ContentSwitcher",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=418-8303&m=dev"
+        },
+        "scope": [
+          {
+            "props": {
+              "size": "sm"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "size": "md"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "size": "lg"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Sm, Md, Lg, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-10T11:23:13.083Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Sm",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "sm"
+            }
+          },
+          {
+            "story": "Md",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "md"
+            }
+          },
+          {
+            "story": "Lg",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "lg"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "sm"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "md"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/ContentSwitcher/ContentSwitcher.stories.tsx",
+            "props": {
+              "size": "lg"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "29d2e61b0cb05e563caa0d63ac642a21ea43486867c79473f52f3e97dc37b264",
+          "cssHash": "1a16565a6e6f3429a73d91538a254d53397fbb2da7e893c924802155fec03f2d",
+          "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+        }
+      }
+    },
+    {
+      "component": "HeroBanner",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=418-8303&m=dev"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-10T13:02:27.310Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src/components/HeroBanner/HeroBanner.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "6d58593d6ab79cf009ab6f81bebe52c12c74d4d179b42b33edf7d0377a042290",
+          "cssHash": "0e86684230417866aff9450a283540796251c7975e39c81363969f28183cc877",
+          "dependencyHash": "1fd1717f15b402b3b901ae367daacc8be7d21171a64155bea0690443f936e2af"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+        }
+      }
+    },
+    {
+      "component": "ReservationCard",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "yes",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=767-348&m=dev"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default; appearance:true, pointer:true; ",
+        "reviewedAt": "2026-12-10T12:14:23.839Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src/components/ReservationCard/ReservationCard.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "15787eabd4b3fb5f274ac7e0bd6e92d3fea18587198d984bc57058bf3bc02853",
+          "cssHash": "5f035c13cda918f7dbd3a215f2e4ab8be9c48b4f1935f736f9b419e95422e992",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+        }
+      }
+    },
+    {
+      "component": "StayCard",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/rLCgzGDM6Gz0q07oc7RvjS/testing-Airbnb-UI-Kit--Community---Copy---Copy-?node-id=424-10613&m=dev"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Default; appearance:true, keyboard:true; ",
+        "reviewedAt": "2026-12-10T12:16:47.296Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Default",
+            "file": "src/components/StayCard/StayCard.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "a2fbc85b3af40b2090d660e198e01f4b31f7740865eb83e2bea9d20746245c02",
+          "cssHash": "c135f2f9ca507c2e7cf12d9793188af8a5d22c24b9ce554fa9ce67972c29b24f",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+        }
+      }
+    },
+    {
+      "component": "RadioButton",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/HtS9bMxdhQ0I4W43kETU48/Airbnb-UI-Kit--Community---Copy-?node-id=213-1944"
+        },
+        "scope": [
+          {
+            "props": {
+              "orientation": "horizontal"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "orientation": "horizontal",
+              "defaultChecked": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "orientation": "horizontal",
+              "disabled": true
+            },
+            "states": [
+              "default",
+              "disabled"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Unchecked, Checked, WithItems, Focus, Disabled, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+        "reviewedAt": "2026-12-10T07:58:39.345Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "disabled",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Unchecked",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Checked",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "defaultChecked": true
+            }
+          },
+          {
+            "story": "WithItems",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Focus",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Disabled",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "disabled": true
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "defaultChecked": true
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "disabled": true
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "eb67484a795d8d853bbe85735c9dec8e90a4a490370c21b7dbf8841471d329a7",
+          "cssHash": "1a41d365950e4ff97098a63adbb50a583bed171399a89939a37161210f6f5516",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "a2981e6688ad881efc806e423eb1d6df1dd067d64f91268e3548abeb7e742f16"
+        }
+      }
+    },
+    {
+      "component": "RadioButton",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/HtS9bMxdhQ0I4W43kETU48/Airbnb-UI-Kit--Community---Copy-?node-id=213-1944"
+        },
+        "scope": [
+          {
+            "props": {
+              "orientation": "horizontal"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "orientation": "horizontal",
+              "defaultChecked": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "orientation": "horizontal",
+              "disabled": true
+            },
+            "states": [
+              "default",
+              "disabled"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Unchecked, Checked, WithItems, Focus, Disabled, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+        "reviewedAt": "2026-12-10T13:34:54.577Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "disabled",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Unchecked",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Checked",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "defaultChecked": true
+            }
+          },
+          {
+            "story": "WithItems",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Focus",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Disabled",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "disabled": true
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "defaultChecked": true
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "disabled": true
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "eb67484a795d8d853bbe85735c9dec8e90a4a490370c21b7dbf8841471d329a7",
+          "cssHash": "1a41d365950e4ff97098a63adbb50a583bed171399a89939a37161210f6f5516",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+        }
+      }
+    },
+    {
+      "component": "RadioButton",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "airbnb",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/HtS9bMxdhQ0I4W43kETU48/Airbnb-UI-Kit--Community---Copy-?node-id=213-1944"
+        },
+        "scope": [
+          {
+            "props": {
+              "orientation": "horizontal"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "orientation": "horizontal",
+              "defaultChecked": true
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "orientation": "horizontal",
+              "disabled": true
+            },
+            "states": [
+              "default",
+              "disabled"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Unchecked, Checked, WithItems, Focus, Disabled, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+        "reviewedAt": "2026-12-10T13:37:38.598Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "disabled",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Unchecked",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Checked",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "defaultChecked": true
+            }
+          },
+          {
+            "story": "WithItems",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Focus",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Disabled",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "disabled": true
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal"
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "defaultChecked": true
+            }
+          },
+          {
+            "story": "Matrix",
+            "file": "src/components/RadioButton/RadioButton.stories.tsx",
+            "props": {
+              "orientation": "horizontal",
+              "disabled": true
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "eb67484a795d8d853bbe85735c9dec8e90a4a490370c21b7dbf8841471d329a7",
+          "cssHash": "1a41d365950e4ff97098a63adbb50a583bed171399a89939a37161210f6f5516",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "a8b4c152efb707d280df247c7fb30eaba94d3055494c08456f68fc2e51d1653c"
+        }
+      }
+    }
+  ]
+}

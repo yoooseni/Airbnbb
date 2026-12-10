@@ -1,0 +1,104 @@
+/* TextInput — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-textinput {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+.ds-textinput__label {
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: var(--font-weight-type-body-copy-12pt-regular);
+  color: var(--color-text-secondary);
+}
+
+.ds-textinput__field-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+  padding: calc(var(--spacing) * 3);
+  border: var(--border-width-thin) solid var(--color-text-disabled);
+  border-radius: var(--radius-md);
+  background: transparent;
+  transition: border-color var(--duration-fast) var(--ease-standard);
+}
+
+.ds-textinput__field-wrapper:not([data-invalid]):focus-within,
+.ds-textinput__field-wrapper:not([data-invalid]):not(:focus-within):has(.ds-textinput__input:not(:placeholder-shown)) {
+  border-width: var(--border-width-thick);
+  border-color: var(--color-text);
+}
+
+.ds-textinput__field-wrapper[data-invalid] {
+  border-color: var(--color-danger);
+  background: var(--color-error-01);
+}
+
+.ds-textinput__field-wrapper[data-invalid]:focus-within,
+.ds-textinput__field-wrapper[data-invalid]:not(:focus-within):has(.ds-textinput__input:not(:placeholder-shown)) {
+  border-width: var(--border-width-thick);
+  border-color: var(--color-danger);
+  background: transparent;
+}
+
+.ds-textinput__field-row {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
+}
+
+.ds-textinput__input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  font-family: inherit;
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-regular);
+  color: var(--color-text-secondary);
+  width: 100%;
+}
+
+.ds-textinput__input::placeholder {
+  color: var(--color-text-secondary);
+}
+
+.ds-textinput__input:not(:placeholder-shown) {
+  color: var(--color-text);
+}
+
+.ds-textinput__input:disabled {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+.ds-textinput__field-wrapper:has(.ds-textinput__input:disabled) {
+  cursor: not-allowed;
+}
+
+.ds-textinput__end-content {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  color: var(--color-text);
+}
+
+.ds-textinput__help {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+}
+
+.ds-textinput__help--invalid {
+  display: flex;
+  align-items: flex-end;
+  gap: calc(var(--spacing) * 2);
+  color: var(--color-danger);
+}
+
+.ds-textinput__error-icon {
+  flex-shrink: 0;
+}

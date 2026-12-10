@@ -1,0 +1,65 @@
+/* PillTabs — semantic/layout tokens only. No primitive references (G1). */
+
+.ds-pilltabs {
+  display: inline-flex;
+  font-family: var(--font-sans);
+}
+
+.ds-pilltabs__list {
+  display: flex;
+  align-items: flex-start;
+  padding: calc(var(--spacing) * 1);
+  border-radius: var(--radius-full);
+  background: var(--color-surface-raised);
+  gap: 0;
+}
+
+.ds-pilltabs__tab {
+  position: relative;
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3);
+  border: 2px solid transparent;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard);
+}
+
+.ds-pilltabs__tab--active {
+  background: var(--color-bg);
+  box-shadow: var(--shadow-elevation-03);
+}
+
+.ds-pilltabs__tab:hover:not(:disabled):not(.ds-pilltabs__tab--active) {
+  background: var(--color-surface);
+}
+
+.ds-pilltabs__tab:focus-visible {
+  outline: none;
+}
+
+.ds-pilltabs__tab--active:focus-visible {
+  background: var(--color-surface);
+  border-color: var(--color-text);
+}
+
+.ds-pilltabs__tab:disabled {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+.ds-pilltabs__panel {
+  padding: calc(var(--spacing) * 4) 0;
+  font-size: var(--text-body-2);
+  line-height: var(--leading-normal);
+  color: var(--color-text-secondary);
+}
+
+.ds-pilltabs__panel:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}

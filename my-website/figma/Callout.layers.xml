@@ -1,0 +1,17 @@
+<instance id="424:10809" name="Callouts" x="0" y="0" width="361" height="165">
+  <frame id="I424:10809;232:2130" name="Frame 62" x="24" y="24" width="313" height="117">
+    <text id="I424:10809;232:2131" name="Your reservation" x="0" y="0" width="313" height="21" />
+    <frame id="I424:10809;232:2132" name="Frame 63" x="0" y="45" width="313" height="72">
+      <rounded-rectangle id="I424:10809;232:2133" name="Rectangle 8" x="0" y="0" width="108" height="72" />
+      <frame id="I424:10809;232:2134" name="Frame 64" x="124" y="0" width="189" height="57">
+        <text id="I424:10809;232:2135" name="CANCELED" x="0" y="0" width="66" height="14" />
+        <frame id="I424:10809;232:2136" name="Frame 65" x="0" y="16" width="189" height="41">
+          <text id="I424:10809;232:2137" name="tiny house, tiny farm" x="0" y="0" width="162" height="19" />
+          <text id="I424:10809;232:2138" name="Reservation code: XMPQKAPZ6D" x="0" y="27" width="189" height="14" />
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+</instance>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

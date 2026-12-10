@@ -1,0 +1,48 @@
+/* PropertyTypeCard — semantic/layout tokens only. */
+
+.ds-property-type-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 10);
+  padding: calc(var(--spacing) * 4);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg);
+  cursor: pointer;
+  transition: border-color var(--duration-fast) var(--ease-standard), background var(--duration-fast) var(--ease-standard);
+  font-family: var(--font-sans);
+  font-size: var(--text-type-body-copy-16pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+  color: var(--color-text);
+  line-height: 1;
+  width: calc(var(--spacing) * 41.5);
+  height: calc(var(--spacing) * 30.75);
+}
+
+.ds-property-type-card:hover {
+  border-color: var(--color-text);
+}
+
+.ds-property-type-card:active {
+  border-color: var(--color-text);
+  transform: scale(0.97);
+}
+
+.ds-property-type-card:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+.ds-property-type-card--selected {
+  background: var(--color-surface);
+  border-color: var(--color-text);
+}
+
+.ds-property-type-card__icon {
+  flex-shrink: 0;
+}
+
+.ds-property-type-card__label {
+  white-space: nowrap;
+}

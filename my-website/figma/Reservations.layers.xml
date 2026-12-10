@@ -1,0 +1,12 @@
+Currently selected nodes:
+- 767:348: Your reservations
+
+
+<frame id="767:348" name="Your reservations" x="80" y="586" width="1513" height="165">
+  <instance id="424:10809" name="Callouts" x="0" y="0" width="361" height="165" />
+  <instance id="424:10810" name="Callouts" x="384" y="0" width="361" height="165" />
+  <instance id="424:10811" name="Callouts" x="768" y="0" width="361" height="165" />
+  <instance id="767:349" name="Callouts" x="1152" y="0" width="361" height="165" />
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

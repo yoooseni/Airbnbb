@@ -1,0 +1,48 @@
+/* RadioButtonsWithLabels — semantic/layout tokens only. No primitive references (G1). */
+
+.ds-radio-labels {
+  display: flex;
+  font-family: var(--font-sans);
+}
+
+/* Subtext=off: row layout, items centered, 12px gap */
+.ds-radio-labels--no-subtext {
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+}
+
+/* Subtext=on: row layout, items start-aligned, 16px gap */
+.ds-radio-labels--subtext {
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 4);
+}
+
+.ds-radio-labels__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.ds-radio-labels--no-subtext .ds-radio-labels__text {
+  padding-top: calc(var(--spacing) * 0.5);
+}
+
+.ds-radio-labels--subtext .ds-radio-labels__text {
+  gap: calc(var(--spacing) * 1);
+  padding-top: calc(var(--spacing) * 0.5);
+}
+
+.ds-radio-labels__label {
+  font-family: var(--font-type-body-copy-16pt-regular);
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-regular);
+  color: var(--color-text);
+  line-height: 1;
+}
+
+.ds-radio-labels__subtext {
+  font-family: var(--font-type-body-copy-14pt-regular);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-tertiary);
+  line-height: 1;
+}

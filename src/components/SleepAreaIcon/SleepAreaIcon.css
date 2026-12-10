@@ -1,0 +1,8 @@
+/* SleepAreaIcon — semantic/layout tokens only. */
+
+.ds-sleep-area-icon {
+  display: inline-block;
+  width: calc(var(--spacing) * 6);
+  height: calc(var(--spacing) * 6);
+  color: var(--color-text);
+}

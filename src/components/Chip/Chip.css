@@ -1,0 +1,46 @@
+/* Chip — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 5);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-type-body-copy-14pt-regular);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  line-height: 1;
+  letter-spacing: var(--tracking-type-body-copy-14pt-regular);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  transition: all var(--duration-fast) var(--ease-standard);
+}
+
+.ds-chip:hover {
+  border-color: var(--color-text);
+}
+
+.ds-chip:active {
+  border-color: var(--color-text);
+}
+
+.ds-chip:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+.ds-chip--selected {
+  background: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-on-primary);
+}
+
+.ds-chip:disabled {
+  color: var(--color-text-disabled);
+  background: var(--color-bg);
+  border-color: var(--color-border);
+  cursor: not-allowed;
+}

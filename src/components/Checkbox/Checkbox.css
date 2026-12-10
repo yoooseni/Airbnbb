@@ -1,0 +1,137 @@
+/* Checkbox — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+
+.ds-checkbox {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 3);
+  cursor: pointer;
+  position: relative;
+}
+
+.ds-checkbox--small {
+  align-items: center;
+}
+
+/* 네이티브 input은 숨기되 접근성은 유지 */
+.ds-checkbox__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+  white-space: nowrap;
+}
+
+/* 커스텀 checkbox box */
+.ds-checkbox__box {
+  flex: none;
+  width: calc(var(--spacing) * 6);
+  height: calc(var(--spacing) * 6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+  border: var(--border-width-thin) solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--duration-fast) var(--ease-standard),
+              border-color var(--duration-fast) var(--ease-standard);
+}
+
+/* Checkmark SVG — checked일 때만 visible */
+.ds-checkbox__check {
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+  color: var(--color-on-primary);
+  opacity: 0;
+  transition: opacity var(--duration-fast) var(--ease-standard);
+}
+
+/* Checked state */
+.ds-checkbox__input:checked ~ .ds-checkbox__box {
+  background: var(--color-text);
+  border-color: var(--color-text);
+}
+
+.ds-checkbox__input:checked ~ .ds-checkbox__box .ds-checkbox__check {
+  opacity: 1;
+}
+
+/* Hover state — unchecked border → --color-text */
+.ds-checkbox:hover .ds-checkbox__box {
+  border-color: var(--color-text);
+}
+
+/* Focus ring — focus-visible 시 outer ring */
+.ds-checkbox__input:focus-visible ~ .ds-checkbox__box {
+  box-shadow:
+    0 0 0 calc(var(--spacing)) var(--color-bg),
+    0 0 0 calc(var(--spacing) + var(--border-width-thick)) var(--color-text);
+  border-radius: var(--radius-md);
+}
+
+/* Content area */
+.ds-checkbox__content {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing));
+  padding-top: calc(var(--spacing) * 0.5);
+}
+
+.ds-checkbox--small .ds-checkbox__content {
+  padding-top: 0;
+}
+
+.ds-checkbox__label {
+  font-family: var(--font-type-body-copy-16pt-regular);
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-regular);
+  line-height: 1;
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+.ds-checkbox--small .ds-checkbox__label {
+  font-family: var(--font-type-body-copy-12pt-regular);
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: var(--font-weight-type-body-copy-12pt-regular);
+}
+
+.ds-checkbox__description {
+  font-family: var(--font-type-body-copy-14pt-regular);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  line-height: 1;
+  color: var(--color-text-tertiary);
+  max-width: calc(var(--spacing) * 80);
+}
+
+/* Invalid state */
+.ds-checkbox--invalid .ds-checkbox__box {
+  border-color: var(--color-danger);
+}
+
+.ds-checkbox--invalid .ds-checkbox__label {
+  color: var(--color-danger);
+}
+
+/* Disabled state */
+.ds-checkbox__input:disabled ~ .ds-checkbox__box {
+  border-color: var(--color-text-disabled);
+  background: var(--color-surface);
+}
+
+.ds-checkbox__input:disabled ~ .ds-checkbox__box .ds-checkbox__check {
+  color: var(--color-text-disabled);
+}
+
+.ds-checkbox:has(.ds-checkbox__input:disabled) {
+  cursor: not-allowed;
+}
+
+.ds-checkbox:has(.ds-checkbox__input:disabled) .ds-checkbox__label,
+.ds-checkbox:has(.ds-checkbox__input:disabled) .ds-checkbox__description {
+  color: var(--color-text-disabled);
+}
