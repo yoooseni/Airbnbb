@@ -1,4 +1,4 @@
-// ds-page-plan: docs/plans/pages/StayBookingSite.md 0b2ff93625a589ae6f78bcba336bd827d35f7d5a02d932379df41d5807880361
+// ds-page-plan: docs/plans/pages/StayBookingSite.md a9634a52ab1106ebf48b8f0319bd12d202834b20e57ce40e5638a01723f00ba5
 import { HeroBanner } from "@/components/HeroBanner";
 import { IconButton } from "@/components/IconButton";
 import { Link } from "@/components/Link";

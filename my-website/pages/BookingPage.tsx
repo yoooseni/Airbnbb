@@ -12,7 +12,9 @@ export default function BookingPage() {
   return (
     <main className="page-Booking">
       <section className="page-Booking__header" data-section="header">
-        <IconButton key="header-logo" label={"Home"} variant={"ghost"}>{"Logo"}</IconButton>
+        <IconButton key="header-logo" label={"Home"} variant={"ghost"}>
+          <img src="/airbnb-logo.svg" alt="Airbnb" style={{ width: "102px", height: "32px" }} />
+        </IconButton>
         <Link key="header-become-host" href={"/"}>{"Become a Host"}</Link>
         <IconButton key="header-globe" label={"Change language"} variant={"ghost"}></IconButton>
         <IconButton key="header-menu" label={"Menu"} variant={"ghost"}></IconButton>
