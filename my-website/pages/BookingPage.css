@@ -18,36 +18,31 @@
   display: flex;
   flex-direction: column;
   gap: var(--spacing);
-  padding-inline: var(--spacing);
-  padding-block: var(--spacing);
+  padding: calc(var(--spacing) * 6);
 }
 .page-Booking__step2 {
   display: flex;
   flex-direction: column;
   gap: var(--spacing);
-  padding-inline: var(--spacing);
-  padding-block: var(--spacing);
+  padding: calc(var(--spacing) * 6);
 }
 .page-Booking__step3 {
   display: flex;
   flex-direction: column;
   gap: var(--spacing);
-  padding-inline: var(--spacing);
-  padding-block: var(--spacing);
+  padding: calc(var(--spacing) * 6);
 }
 .page-Booking__summary {
   display: flex;
   flex-direction: column;
   gap: var(--spacing);
-  padding-inline: var(--spacing);
-  padding-block: var(--spacing);
+  padding: calc(var(--spacing) * 6);
 }
 .page-Booking__notice {
   display: flex;
-  flex-direction: column;
+  align-items: center;
   gap: var(--spacing);
-  padding-inline: var(--spacing);
-  padding-block: var(--spacing);
+  padding: calc(var(--spacing) * 4);
 }
 .page-Booking__footer {
   display: flex;

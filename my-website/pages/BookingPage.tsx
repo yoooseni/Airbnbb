@@ -1,4 +1,4 @@
-// ds-page-plan: docs/plans/pages/StayBookingSite.md d5eaf64ef22f11cc74bd0336a25e0a97b32dec8212beb068d891977c0607d102
+// ds-page-plan: docs/plans/pages/StayBookingSite.md babbef5d2c22a94c74da411e0d7da6437a16c0768094daacc52526fbb4a8356e
 import { Button } from "@/components/Button";
 import { Card } from "@/components/Card";
 import { IconButton } from "@/components/IconButton";
@@ -12,9 +12,7 @@ export default function BookingPage() {
   return (
     <main className="page-Booking">
       <section className="page-Booking__header" data-section="header">
-        <IconButton key="header-logo" label={"Home"} variant={"ghost"}>
-          <img src="/airbnb-logo.svg" alt="Airbnb" style={{ width: "102px", height: "32px" }} />
-        </IconButton>
+        <Link key="header-logo" href={"/"}>{"Airbnb logo image"}</Link>
         <Link key="header-become-host" href={"/"}>{"Become a Host"}</Link>
         <IconButton key="header-globe" label={"Change language"} variant={"ghost"}></IconButton>
         <IconButton key="header-menu" label={"Menu"} variant={"ghost"}></IconButton>

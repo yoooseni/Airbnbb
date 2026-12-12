@@ -1,7 +1,7 @@
 ---
 kind: page
 site: StayBookingSite
-revision: 34
+revision: 41
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png; my-website/figma/Booking.png
 facts_complete: true
@@ -121,16 +121,15 @@ open_questions: 0
           "items": [
             {
               "id": "header-logo",
-              "component": "IconButton",
+              "component": "Link",
               "props": {
-                "label": "Home",
-                "variant": "ghost"
+                "href": "/"
               },
               "states": [
                 "default"
               ],
               "children": [
-                "Logo"
+                "Airbnb logo image"
               ]
             },
             {
@@ -295,183 +294,87 @@ open_questions: 0
           "items": [
             {
               "id": "stay-card-1",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-1-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-2",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-2-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-3",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-3-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-4",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-4-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-5",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1560185008-b033196758ee?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-5-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1560185008-b033196758ee?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-6",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1560185007-c53644e547c4?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-6-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1560185007-c53644e547c4?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-7",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-7-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-8",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-8-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-9",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1560185007-c53644e547c4?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-9-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1560185007-c53644e547c4?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-10",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-10-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-11",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1560185007-c53644e547c4?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-11-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1560185007-c53644e547c4?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             },
             {
               "id": "stay-card-12",
-              "component": "StayCard",
-              "props": {
-                "city": "Groveland, California",
-                "rating": "4.91",
-                "location": "Yosemite National Park",
-                "dates": "Oct 23 – 28",
-                "pricePerNight": "$289",
-                "imageSrc": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&q=80"
-              },
-              "states": [
-                "default"
-              ]
+              "component": "Link",
+              "props": { "href": "/booking" },
+              "children": [{ "id": "stay-card-12-inner", "component": "StayCard", "props": { "city": "Groveland, California", "rating": "4.91", "location": "Yosemite National Park", "dates": "Oct 23 – 28", "pricePerNight": "$289", "imageSrc": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600&q=80" }, "states": ["default"] }],
+              "states": ["default"]
             }
           ]
         },
@@ -959,16 +862,15 @@ open_questions: 0
           "items": [
             {
               "id": "header-logo",
-              "component": "IconButton",
+              "component": "Link",
               "props": {
-                "label": "Home",
-                "variant": "ghost"
+                "href": "/"
               },
               "states": [
                 "default"
               ],
               "children": [
-                "Logo"
+                "Airbnb logo image"
               ]
             },
             {
@@ -1229,42 +1131,31 @@ open_questions: 0
           "display": "flex",
           "flex-direction": "column",
           "gap": "var(--spacing)",
-          "padding": "calc(var(--spacing) * 6)",
-          "border": "1px solid var(--color-border)",
-          "border-radius": "var(--radius-lg)",
-          "box-shadow": "var(--shadow-elevation-03)"
+          "padding": "calc(var(--spacing) * 6)"
         },
         "step2": {
           "display": "flex",
           "flex-direction": "column",
           "gap": "var(--spacing)",
-          "padding": "calc(var(--spacing) * 6)",
-          "border": "1px solid var(--color-border)",
-          "border-radius": "var(--radius-lg)"
+          "padding": "calc(var(--spacing) * 6)"
         },
         "step3": {
           "display": "flex",
           "flex-direction": "column",
           "gap": "var(--spacing)",
-          "padding": "calc(var(--spacing) * 6)",
-          "border": "1px solid var(--color-border)",
-          "border-radius": "var(--radius-lg)"
+          "padding": "calc(var(--spacing) * 6)"
         },
         "summary": {
           "display": "flex",
           "flex-direction": "column",
           "gap": "var(--spacing)",
-          "padding": "calc(var(--spacing) * 6)",
-          "border": "1px solid var(--color-border)",
-          "border-radius": "var(--radius-lg)"
+          "padding": "calc(var(--spacing) * 6)"
         },
         "notice": {
           "display": "flex",
           "align-items": "center",
           "gap": "var(--spacing)",
-          "padding": "calc(var(--spacing) * 4)",
-          "background": "#FFF0F5",
-          "border-radius": "var(--radius-lg)"
+          "padding": "calc(var(--spacing) * 4)"
         },
         "footer": {
           "display": "flex",
