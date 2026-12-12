@@ -4,6 +4,7 @@ import App from "./App";
 import { DsLocaleProvider } from "./lib/i18n";
 import config from "../web.config.json";
 import "./tokens/tokens.css";
+import "./pages-overrides.css";
 import { registerFonts } from "./assets/fonts";
 
 // 웹사이트는 실제로 쓰는 글꼴만 브라우저가 내려받는다.
