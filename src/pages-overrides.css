@@ -1,9 +1,13 @@
-a:has(> .ds-staycard) {
-  color: inherit;
-  text-decoration: none;
-  display: block;
+.ds-link:has(> .ds-staycard) {
+  color: inherit !important;
+  text-decoration: none !important;
+  display: block !important;
+  width: 100%;
 }
-a:has(> .ds-staycard):hover {
-  text-decoration: none;
-  color: inherit;
+.ds-link:has(> .ds-staycard):hover {
+  text-decoration: none !important;
+  color: inherit !important;
+}
+.ds-link:has(> .ds-staycard) .ds-staycard__heart {
+  pointer-events: none;
 }
